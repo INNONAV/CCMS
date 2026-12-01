@@ -20,6 +20,13 @@
       "to": 62049
     }
   ],
+  "internalsVisibleTo": [
+    {
+      "id": "5647d6cb-23d0-46ee-9219-4437cf0e45eb",
+      "name": "INNO Insides",
+      "publisher": "INNONAV IT-Dienstleistungen GmbH"
+    }
+  ],
   "resourceExposurePolicy": {
     "allowDebugging": true,
     "allowDownloadingSource": true,
