@@ -15,7 +15,7 @@ page 62003 "D4P BC Environment List"
     Caption = 'D365BC Environments';
     CardPageId = "D4P BC Environment Card";
     SourceTable = "D4P BC Environment";
-    SourceTableView = sorting("Customer No.", "Tenant ID", Type, Name);
+    SourceTableView = sorting("Customer No.", Indentation, "Tenant ID", Type, Name);
     Editable = false;
     PageType = List;
     UsageCategory = Lists;
@@ -28,6 +28,10 @@ page 62003 "D4P BC Environment List"
             repeater(GroupName)
             {
                 FreezeColumn = Name;
+                IndentationColumn = Rec.Indentation;
+                IndentationControls = Name;
+                ShowAsTree = true;
+                TreeInitialState = ExpandAll;
 
                 field("Customer No."; Rec."Customer No.")
                 {

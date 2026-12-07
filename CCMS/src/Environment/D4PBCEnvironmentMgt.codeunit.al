@@ -41,6 +41,7 @@ codeunit 62000 "D4P BC Environment Mgt"
             BCEnvironment.Init();
             BCEnvironment."Customer No." := BCTenant."Customer No.";
             BCEnvironment."Tenant ID" := BCTenant."Tenant ID";
+            BCEnvironment.Indentation := 1;
 
             foreach JsonTokenLoop in JsonArray do begin
                 JsonObjectLoop := JsonTokenLoop.AsObject();

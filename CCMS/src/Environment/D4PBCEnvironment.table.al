@@ -214,6 +214,12 @@ table 62002 "D4P BC Environment"
             FieldClass = FlowField;
             ToolTip = 'Specifies the name of the customer associated with this environment.';
         }
+        field(39; Indentation; Integer)
+        {
+            Caption = 'Indentation';
+            Editable = false;
+            ToolTip = 'Specifies the level in the environment list: 0 for the group header of a customer, 1 for an environment.';
+        }
     }
 
     keys
@@ -221,6 +227,9 @@ table 62002 "D4P BC Environment"
         key(Key1; "Customer No.", "Tenant ID", Name)
         {
             Clustered = true;
+        }
+        key(CustomerTree; "Customer No.", Indentation, "Tenant ID", Type, Name)
+        {
         }
     }
 }

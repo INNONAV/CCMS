@@ -1269,6 +1269,18 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table D4P BC Environment - Field Ignore Update Window - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 3113203544 - Field 2200046723 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the level in the environment list: 0 for the group header of a customer, 1 for an environment.</source>
+          <target>Gibt die Ebene in der Umgebungsliste an: 0 für die Gruppenzeile eines Kunden, 1 für eine Umgebung.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table D4P BC Environment - Field Indentation - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 3113203544 - Field 2200046723 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Indentation</source>
+          <target>Einrückung</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table D4P BC Environment - Field Indentation - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 3113203544 - Field 2538207455 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Latest Selectable Date</source>
           <target>Letztes wählbares Datum</target>
